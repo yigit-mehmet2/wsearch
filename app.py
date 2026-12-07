@@ -19,8 +19,6 @@ if args.address:
 else:
     query = args.query
 
-
-
 # Logging Part
 logging.basicConfig(
     filename=".wsearchlog.log",
